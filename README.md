@@ -1,7 +1,6 @@
 # AI-Assisted Teacher Workspace (TeacherStudio AI)
 
-**Live Demo:** [https://teacher-workspace-theta.vercel.app/]  
-**Presentation Slides (PDF):** [View Capstone Presentation PDF](./docs/TeacherStudio-AI-Presentation.pdf) *(replace with your Google Drive / PDF link)*  
+**Live Demo:** [https://teacher-workspace-theta.vercel.app/]   
 **Colour Palette:** [Coolors Workspace Palette — Indigo `#4F46E5`, Slate `#0F172A`, Emerald `#059669`, Sky `#0284C7`, Amber `#D97706`]
 
 ---
